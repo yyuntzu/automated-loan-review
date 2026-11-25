@@ -84,6 +84,13 @@ user input → SKILL.md → scripts/agent_runner.py → BQ/GCS → credit_memo_w
 - "分析 [TICKER]"、"[TICKER] credit"、"[TICKER] financials"
 - "幫我寫信用報告"、"跑 SEC 數據"、"EDGAR 財務"
 
+### CLI request routing
+
+Use `--request` to pass an existing verified fiscal request to the formal CLI.
+`--report-request` and `--period-request` are aliases for `--request`.
+For legacy execution, pass `--legacy --period-request REQUEST.json`.
+Use `--source-request` for source-only staging.
+
 ### Loan Review contract and required inputs (Block 1)
 
 Read [the acceptance specification](references/loan-review-acceptance-spec-v1.0.md)
