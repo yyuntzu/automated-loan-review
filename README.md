@@ -25,3 +25,7 @@ The output directory must be empty. Exit status 0 means accepted, 2 means a comp
 ## Local configuration
 
 `.env.example` is a template, not an automatically loaded credential file. Configure your own SEC user agent and any optional provider/cloud credentials in the execution environment. Credentials, `.env`, virtual environments, logs and generated reports are excluded from version control. Existing local credentials and external Codex skills are not included in this package.
+
+## Portfolio preview
+
+The [static project page](docs/index.html) explains the SEC-to-dbt workflow and links to the Alphabet Q3 Looker Studio draft. The report retains its existing Google access controls. The page can be served directly from `docs/` without a build step.

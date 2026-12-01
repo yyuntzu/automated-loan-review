@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Automated Loan Review portfolio case study with a Looker Studio draft for Alphabet.">
+  <title>Automated Loan Review | Portfolio</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #182933; background: #f2f6f5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.65; }
+    main, footer { max-width: 68rem; margin-inline: auto; padding-inline: clamp(1.25rem, 5vw, 4rem); }
+    header { padding-block: clamp(3rem, 9vw, 7rem) 2rem; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { font-family: Georgia, serif; font-size: clamp(2.7rem, 8vw, 5.4rem); line-height: 1.03; letter-spacing: -.045em; margin-bottom: 1.3rem; }
+    h2 { font-size: clamp(1.55rem, 4vw, 2.15rem); line-height: 1.2; }
+    h3 { font-size: 1rem; margin-bottom: .35rem; }
+    .intro { max-width: 61ch; font-size: 1.15rem; color: #40555d; }
+    .report { padding: clamp(1.4rem, 5vw, 3rem); background: #153c3e; color: #fff; border-radius: 1rem; }
+    .report p { max-width: 66ch; }
+    .report .status { color: #f5df9e; font-weight: 700; font-size: .875rem; }
+    .button { display: inline-block; padding: .65rem 1rem; color: #123334; background: #daf3de; text-decoration: none; border-radius: .4rem; font-weight: 700; }
+    .access { margin: .75rem 0 0; color: #dce8e6; font-size: .9rem; }
+    .workflow { padding-block: 2.6rem 1rem; }
+    ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem 2rem; padding-left: 1.5rem; }
+    li::marker { color: #216058; font-weight: 700; }
+    footer { padding-block: 1rem 2rem; }
+    a { color: #155b52; text-underline-offset: .2em; }
+    a:focus-visible { outline: .2rem solid #cf761a; outline-offset: .25rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Automated Loan Review</h1>
+      <p class="intro">A portfolio project that transforms public SEC filings into reusable financial metrics and a credit review workflow.</p>
+    </header>
+    <section class="report" aria-labelledby="report-title">
+      <p class="status">Draft · Pending validation</p>
+      <h2 id="report-title">Alphabet Q3 financial dashboard</h2>
+      <p>The Looker Studio draft is designed to compare Q3 2026 and Q3 2025 year-to-date financials. Report charts and calculated metrics are pending validation.</p>
+      <a class="button" href="https://lookerstudio.google.com/reporting/46ca7044-aa5b-4217-b6f2-ea16411a7cdb">Open Looker Studio draft</a>
+      <p class="access">Google sign-in and report access may be required.</p>
+    </section>
+    <section class="workflow" aria-labelledby="workflow-title">
+      <h2 id="workflow-title">How the data flows</h2>
+      <ol>
+        <li><h3>Ingest filings</h3><p>Collect public SEC financial statement data with Python.</p></li>
+        <li><h3>Model metrics</h3><p>Use BigQuery and dbt to align reporting periods and define reusable calculations.</p></li>
+        <li><h3>Review results</h3><p>Present financial trends in Looker Studio alongside the credit review workflow.</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer><a href="https://github.com/yyuntzu/automated-loan-review">View source on GitHub</a></footer>
+</body>
+</html>
